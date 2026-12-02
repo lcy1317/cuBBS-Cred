@@ -1,0 +1,29 @@
+analysis_role,condition,condition_label,operation,operation_label,batch_size,streams,repetitions,median_operations_per_s,minimum_operations_per_s,maximum_operations_per_s,cv_operations_per_s_pct
+factor-reference,cpu-unique,CPU / unique issuer (capacity reference),sign,Sign,8,128,5,2811.7912457637312,2811.096480682767,2814.9858201563816,0.06341360703395837
+factor-reference,cpu-unique,CPU / unique issuer (capacity reference),verify-signature,Verify,8,128,5,2738.8486016757274,2729.4665565667256,2744.5421095597667,0.22554010827906718
+factor-reference,cpu-unique,CPU / unique issuer (capacity reference),proof-gen,ProofGen,8,128,5,1977.9021542397088,1960.5328004407545,1978.3182863643767,0.39426293486880776
+factor-reference,cpu-unique,CPU / unique issuer (capacity reference),proof-verify,ProofVerify,8,128,5,2630.7177066098866,2628.704620802034,2650.3662094134047,0.3398198820332873
+factor-gpu,production-unique,GPU / unique issuer,sign,Sign,512,1,3,42904.85372493039,42712.20172291669,43023.6038620379,0.3664995311846528
+factor-gpu,production-unique,GPU / unique issuer,verify-signature,Verify,512,1,3,2888.7988105116706,2884.4698008760383,2890.0874341684844,0.10190336314130528
+factor-gpu,production-unique,GPU / unique issuer,proof-gen,ProofGen,512,1,3,19666.65196130812,19488.0484594685,19733.45618970126,0.6463636735825873
+factor-gpu,production-unique,GPU / unique issuer,proof-verify,ProofVerify,512,1,3,13305.019340654664,13302.582123045053,13414.140445772273,0.4776127787193959
+factor-gpu,production-shared,GPU / shared issuer,sign,Sign,512,1,3,53896.238771099095,53776.793892284724,53967.05558272648,0.17847240710751003
+factor-gpu,production-shared,GPU / shared issuer,verify-signature,Verify,512,1,3,60256.35003950754,59936.10962984958,60385.671851860585,0.3844968306565418
+factor-gpu,production-shared,GPU / shared issuer,proof-gen,ProofGen,512,1,3,28635.435515477857,28149.107210355574,28898.043175869232,1.3304790688406751
+factor-gpu,production-shared,GPU / shared issuer,proof-verify,ProofVerify,512,1,3,26583.076950677358,26480.11553339425,26651.78946790823,0.32517530416081725
+legacy-dispatch-control,serial-shape-shared,Serial shape buckets / shared issuer,sign,Sign,512,1,3,36094.77127984347,36060.88618807806,36331.299065223495,0.4073816607969446
+legacy-dispatch-control,serial-shape-shared,Serial shape buckets / shared issuer,verify-signature,Verify,512,1,3,38960.49638700187,38894.55730404741,38987.74996250088,0.12302653433335564
+legacy-dispatch-control,serial-shape-shared,Serial shape buckets / shared issuer,proof-gen,ProofGen,512,1,3,17759.110760556952,17601.061577457436,17789.1254805171,0.5702899032793014
+legacy-dispatch-control,serial-shape-shared,Serial shape buckets / shared issuer,proof-verify,ProofVerify,512,1,3,14585.48883650364,14314.211075377329,14789.317650873416,1.63668070177685
+legacy-dispatch-control,serial-shape-unique,Serial shape buckets / unique issuer,sign,Sign,512,1,5,27331.01006499193,27189.173997758142,27374.771785925706,0.27140343261433714
+legacy-dispatch-control,serial-shape-unique,Serial shape buckets / unique issuer,verify-signature,Verify,512,1,5,7356.211308746688,7196.080073416515,7620.492746161407,2.1369952431041086
+legacy-dispatch-control,serial-shape-unique,Serial shape buckets / unique issuer,proof-gen,ProofGen,512,1,5,10460.25525548991,10123.384088068246,11240.719666982295,4.033205885988916
+legacy-dispatch-control,serial-shape-unique,Serial shape buckets / unique issuer,proof-verify,ProofVerify,512,1,5,8231.235430121898,8147.67747456392,8251.648564433723,0.4914311644347929
+audit-only,aggregate-off-shared,GPU / shared issuer / pre-B aggregation off,sign,Sign,512,1,3,53897.21212686485,53645.65033482575,53932.87419781396,0.2908538428881371
+verify-policy-control,aggregate-off-shared,GPU / shared issuer / pre-B aggregation off,verify-signature,Verify,512,1,3,2925.7865682082816,2923.7233335346587,2928.517950124549,0.0821957351394961
+audit-only,aggregate-off-shared,GPU / shared issuer / pre-B aggregation off,proof-gen,ProofGen,512,1,3,29067.636811279368,28874.320495688098,29123.512698191025,0.4505596919211158
+audit-only,aggregate-off-shared,GPU / shared issuer / pre-B aggregation off,proof-verify,ProofVerify,512,1,3,17379.49523118846,17340.941929009292,17458.37651456737,0.3441641000343596
+audit-only,aggregate-off-unique,GPU / unique issuer / pre-B aggregation off,sign,Sign,512,1,3,42769.12958958556,42717.316341386744,42808.31976757845,0.1067402671707613
+verify-policy-control,aggregate-off-unique,GPU / unique issuer / pre-B aggregation off,verify-signature,Verify,512,1,3,2890.247936516379,2888.066738438965,2895.965184182615,0.1410726147566432
+audit-only,aggregate-off-unique,GPU / unique issuer / pre-B aggregation off,proof-gen,ProofGen,512,1,3,19607.439907167747,19093.094136705065,19706.837039265705,1.6920209036027367
+audit-only,aggregate-off-unique,GPU / unique issuer / pre-B aggregation off,proof-verify,ProofVerify,512,1,3,13366.36948571231,13080.197085482385,13445.003790956187,1.4438420341390517

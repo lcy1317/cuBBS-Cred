@@ -1,0 +1,17 @@
+row_id,method,device,dynamic_batching,structural_cache,cpu_cores,cpu_threads,cpu_numa
+omni_rtx5060ti_b0_c0,cuBBS-Cred,RTX 5060 Ti,Off,Off,,,
+omni_rtx5060ti_b0_c1,cuBBS-Cred,RTX 5060 Ti,Off,On,,,
+omni_rtx5060ti_b1_c0,cuBBS-Cred,RTX 5060 Ti,On,Off,,,
+omni_rtx5060ti_b1_c1,cuBBS-Cred,RTX 5060 Ti,On,On,,,
+cubbs_rtx5090_b0_c0,cuBBS-Cred,RTX 5090,Off,Off,,,
+cubbs_rtx5090_b0_c1,cuBBS-Cred,RTX 5090,Off,On,,,
+cubbs_rtx5090_b1_c0,cuBBS-Cred,RTX 5090,On,Off,,,
+cubbs_rtx5090_b1_c1,cuBBS-Cred,RTX 5090,On,On,,,
+spruceid_epyc9554,SpruceID,EPYC 9554,/,/,64,128,1
+spruceid_epyc7763,SpruceID,EPYC 7763,/,/,64,128,0
+procivis_epyc9554,Procivis One,EPYC 9554,/,/,64,128,1
+procivis_epyc7763,Procivis One,EPYC 7763,/,/,64,128,0
+grotto_epyc9554,Grotto,EPYC 9554,/,/,64,128,1
+grotto_epyc7763,Grotto,EPYC 7763,/,/,64,128,0
+digitalbazaar_epyc9554,Digital Bazaar,EPYC 9554,/,/,64,128,1
+digitalbazaar_epyc7763,Digital Bazaar,EPYC 7763,/,/,64,128,0
